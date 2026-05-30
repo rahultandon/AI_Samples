@@ -1,0 +1,6 @@
+@AI_Samples_HostAddress = http://localhost:5118
+
+GET {{AI_Samples_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
